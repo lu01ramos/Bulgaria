@@ -48,7 +48,7 @@ DAYS = [
     "A grande catedral neobizantina, símbolo de Sofia. Observar as cúpulas, mármores, luminárias, iconóstase e pinturas murais.",
     "Local: Alexander Nevsky Square, Sofia."]),
    dict(t="13h35–13h55", n="Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
-    "A poucos minutos a pé da catedral. Construída no século VI, é uma das igrejas mais antigas da cidade e está ligada à história da Serdica cristã. Se houver tempo, ver a necrópole subterrânea.",
+    "A poucos minutos a pé da catedral. Construída no século VI, é uma das igrejas mais antigas da cidade e está ligada à história da Serdica cristã. A necrópole subterrânea fecha às segundas e fica para terça.",
     "Local: 2 Paris Street, Sofia."]),
    dict(t="14h–14h10", n="Igreja Russa de São Nicolau", m="Russian Church St. Nicholas, Sofia", p=[
     "Pequena igreja de 1914 com cúpulas douradas em estilo moscovita, no Boulevard Tsar Osvoboditel."]),
@@ -73,7 +73,7 @@ DAYS = [
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
   title="Boyana, arqueologia e arte socialista",
-  route=route(["Boyana Church, Sofia", "National Archaeological Institute with Museum, Sofia",
+  route=route(["Boyana Church, Sofia", "Basilica of St. Sophia, Sofia", "National Archaeological Institute with Museum, Sofia",
                "Museum of Socialist Art, Sofia"], "driving"),
   intro=[],
   walk="Pernoite em Sofia.",
@@ -81,16 +81,19 @@ DAYS = [
    dict(t="9h–9h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
     l=[("Horário oficial", "https://historymuseum.org/boyana-church/")], p=[
     "Patrimônio da UNESCO, com afrescos medievais de 1259. Abre às 9h (inverno: 9h–17h30), antes dos grupos. Entram até 9 pessoas por vez, por cerca de 10 minutos, por conservação."]),
-   dict(t="10h15–12h15", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
+   dict(t="10h–10h40", n="Necrópole da Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
+    "Museu subterrâneo sob a basílica: túmulos romanos e paleocristãos da antiga Serdica, com pinturas, e as fundações de igrejas anteriores. Entrada pelo lado da igreja, a 5 minutos a pé do Museu Arqueológico.",
+    "Fecha às segundas; abre de terça a domingo, por volta das 9h às 17h no inverno (confirmar)."]),
+   dict(t="10h50–12h45", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
     l=[("Horários e ingressos", "https://naim.bg/en/content/category/300/80/")], p=[
     "Numa antiga mesquita do século XV. Paleolítico, Neolítico e Calcolítico, artefatos trácios, esculturas antigas e exposição temporária, se ainda disponível na data.",
     "Inverno: 10h–17h, fecha às segundas; adulto 6 euros."]),
-   dict(t="12h30–13h30", n="Almoço no centro", m="restaurants Sofia center", p=[]),
-   dict(t="14h–15h30", n="Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia",
+   dict(t="13h–14h", n="Almoço no centro", m="restaurants Sofia center", p=[]),
+   dict(t="14h20–15h50", n="Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia",
     l=[("Página oficial", "https://nationalgallery.bg/visiting/museum-of-socialist-period/")], p=[
     "Jardim com mais de 70 esculturas da era comunista (Lênin, Dimitrov e outros), a grande estrela vermelha que ficava no alto da antiga sede do Partido e uma sala com filmes de propaganda.",
     "Terça a domingo, 10h–18h (bilheteria até 17h30); adulto 8 euros. Fica no bairro de Iztok, a cerca de 15 minutos de carro do centro."]),
-   dict(t="16h–18h", n="Fim de tarde — escolher um", p=[
+   dict(t="16h15–18h", n="Fim de tarde — escolher um", p=[
     "Opção 1: Museu Regional de História de Sofia, dentro do prédio dos Banhos Minerais, com a Serdica romana e a Sofia otomana.",
     "Opção 2: Galeria Nacional Kvadrat 500, o grande museu de arte búlgara, atrás da Catedral Alexandre Nevsky.",
     "Opção 3: mais lojas no Mercado Central (Tsentralni Hali) e nas ruas Graf Ignatiev e Tsar Shishman, com lojas pequenas e de design.",
