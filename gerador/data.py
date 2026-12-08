@@ -27,58 +27,76 @@ INTRO = [
 
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="4/1", place="Sofia",
-  title="Chegada e centro de Sofia",
-  route=route(["Sofia Airport", "37 Tsar Shishman Street, Sofia", "Alexander Nevsky Cathedral, Sofia",
-               "Basilica of St. Sophia, Sofia", "Orsetti Pasticceria, Dondukov Boulevard 19, Sofia",
-               "Vitosha Boulevard 21, Sofia"], "walking"),
-  intro=[],
+  title="Chegada, centro de Sofia e Museu Nacional de História",
+  route=route(["Alexander Nevsky Cathedral, Sofia", "Basilica of St. Sophia, Sofia",
+               "Russian Church St. Nicholas, Sofia", "Rotunda of St. George, Sofia",
+               "Ancient Serdica Complex, Sofia", "Banya Bashi Mosque, Sofia",
+               "Central Mineral Baths, Sofia"], "walking"),
+  intro=["A manhã fica para descansar. A tarde aproveita que o Museu Nacional de História abre às segundas, e a noite fica para as lojas do Boulevard Vitosha."],
   walk="Jantar e pernoite em Sofia.",
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
-    "Desembarque, controle de passaportes e retirada das malas."]),
+    "Desembarque, controle de passaportes, retirada das malas e do carro alugado."]),
    dict(t="9h45–10h45", n="Traslado e chegada ao hotel", p=[
     "Ir ao hotel, deixar as malas e, se possível, entrar no quarto. O deslocamento de carro até a região central costuma exigir cerca de 25–45 minutos, conforme o trânsito e a localização do hotel. Solicitar antecipadamente check-in antes do horário habitual."]),
    dict(t="10h45–12h30", n="Descanso sem compromisso", p=[
     "Banho, descanso e tempo para se recuperar da viagem. Se o quarto ainda não estiver disponível, deixar as malas na recepção e adaptar a manhã com um café próximo ao hotel."]),
-   dict(t="12h45–14h", n="Almoço com calma — The Little Things", m="The Little Things, 37 Tsar Shishman Street, Sofia",
-    l=[("Página e reserva", "https://www.tera-reserve.com/en/venues/the-little-things")], p=[
-    "Restaurante acolhedor, instalado em uma casa antiga, com salas decoradas e cozinha europeia contemporânea. É uma escolha agradável para uma primeira refeição, sem precisar fazer um almoço formal ou apressado. Reservar mesa no interior para o inverno.",
-    "Local: 37 Tsar Shishman Street, Sofia."]),
-   dict(t="14h15–14h30", n="Catedral de Alexandre Nevsky", m="Alexander Nevsky Cathedral, Sofia",
+   dict(t="12h30–13h", n="Almoço rápido — banitsa", m="banitsa bakery Sofia center", p=[
+    "Lanche típico búlgaro: banitsa (massa folhada com queijo) com iogurte ou ayran, numa padaria do centro. Rápido, para aproveitar a tarde."]),
+   dict(t="13h15–13h35", n="Catedral de Alexandre Nevsky", m="Alexander Nevsky Cathedral, Sofia",
     l=[("Horário oficial", "https://www.cathedral.bg/en/visit-us/")], p=[
-    "Visita ao interior da grande catedral neobizantina, símbolo de Sofia. Observar as cúpulas, mármores, luminárias, iconóstase e pinturas murais. Uma visita sem pressa, mas sem museu da cripta neste dia, para não sobrecarregar a chegada.",
+    "A grande catedral neobizantina, símbolo de Sofia. Observar as cúpulas, mármores, luminárias, iconóstase e pinturas murais.",
     "Local: Alexander Nevsky Square, Sofia."]),
-   dict(t="14h30–15h", n="Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
-    "A poucos minutos a pé da catedral. Construída no século VI, é uma das igrejas mais antigas da cidade e está ligada à história da Serdica cristã. Ver a Necrópole.",
+   dict(t="13h35–13h55", n="Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
+    "A poucos minutos a pé da catedral. Construída no século VI, é uma das igrejas mais antigas da cidade e está ligada à história da Serdica cristã. Se houver tempo, ver a necrópole subterrânea.",
     "Local: 2 Paris Street, Sofia."]),
-   dict(t="15h–15h30", n="Orsetti Pasticceria — café e doce", m="Orsetti, 19 Knyaz Alexander Dondukov Boulevard, Sofia",
-    l=[("Site da confeitaria", "https://orsetti.bg/")], p=[
-    "Pausa confortável para cappuccino, chá, bolos e pequenos doces de inspiração italiana. Boa oportunidade de descansar os pés antes da caminhada final pelo centro. A unidade do Boulevard Dondukov fica no caminho em direção ao núcleo histórico.",
-    "Local: 19 Knyaz Alexander Dondukov Boulevard, Sofia."]),
-   dict(t="16h–19h", n="Boulevard Vitosha — lojas e presentes", m="Vitosha Boulevard, Sofia",
+   dict(t="14h–14h10", n="Igreja Russa de São Nicolau", m="Russian Church St. Nicholas, Sofia", p=[
+    "Pequena igreja de 1914 com cúpulas douradas em estilo moscovita, no Boulevard Tsar Osvoboditel."]),
+   dict(t="14h15–14h35", n="Rotunda de São Jorge e Serdica", m="Rotunda of St. George, Sofia", p=[
+    "A Rotunda, do século IV, é o edifício mais antigo de Sofia, com afrescos medievais. Em volta e na estação de metrô Serdika ficam as ruínas romanas da antiga Serdica, ao ar livre e gratuitas."]),
+   dict(t="14h35–14h50", n="Mesquita Banya Bashi e Banhos Minerais", m="Banya Bashi Mosque, Sofia", p=[
+    "A mesquita otomana de 1576 e, ao lado, o belo prédio dos Banhos Minerais Centrais. Em frente há fontes públicas de água mineral quente."]),
+   dict(k="move", t="15h–15h30", n="Carro até o Museu Nacional de História", m="National Historical Museum, Sofia", p=[
+    "Cerca de 25 minutos até Boyana, no pé da montanha Vitosha."]),
+   dict(t="15h30–17h45", n="Museu Nacional de História", m="National Historical Museum, Sofia",
+    l=[("Horários e preços", "https://historymuseum.org/prices-and-working-time/")], p=[
+    "Abre todos os dias, inclusive segunda: no inverno, 9h30–18h, com bilheteria até 17h15. Prioridade para os tesouros trácios, a Pré-História e as artes decorativas medievais."]),
+   dict(t="18h15–20h", n="Boulevard Vitosha — lojas e presentes", m="Vitosha Boulevard, Sofia",
     l=[("Top Gifts no mapa", maps("Top Gifts, Vitosha Blvd 28, Sofia")),
        ("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia")),
        ("Kiwi & Ceramics no mapa", maps("Kiwi & Ceramics, William Gladstone St 46, Sofia"))], p=[
     "A principal rua de pedestres e compras do centro. Olhar lojas de roupas, acessórios, cosméticos e lembranças. Para presentes búlgaros, procurar cerâmicas tradicionais, pequenos objetos artesanais, livros e cartões ilustrados, cosméticos de rosas e doces de rosa.",
     "Lojas para salvar no Maps: Top Gifts — Vitosha Blvd. 28 (lembranças tradicionais); Gifted — Ivan Denkoglu St. 24 (design, livros e souvenirs autorais); Kiwi & Ceramics — William Gladstone St. 46 (pequenos objetos e cerâmica artesanal)."]),
-   dict(t="Jantar", n="Jantar — OPA Greek Restaurant", m="OPA Greek Restaurant, Vitosha Blvd 21, Sofia", p=[
+   dict(t="20h15", n="Jantar — OPA Greek Restaurant", m="OPA Greek Restaurant, Vitosha Blvd 21, Sofia", p=[
     "Restaurante grego com gyros, souvlaki, saladas e outros pratos mediterrâneos. Tem mesas internas e fica no próprio calçadão comercial, no Hotel Les Fleurs.",
     "Local: Vitosha Blvd 21, Sofia."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
-  title="Museus de Sofia",
-  route=route(["National Archaeological Museum, Sofia", "Boyana Church, Sofia", "National Historical Museum, Sofia"], "driving"),
+  title="Boyana, arqueologia e arte socialista",
+  route=route(["Boyana Church, Sofia", "National Archaeological Institute with Museum, Sofia",
+               "Museum of Socialist Art, Sofia"], "driving"),
   intro=[],
   walk="Pernoite em Sofia.",
   items=[
-   dict(t="10h–12h45", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
-    l=[("Site oficial", "https://naim.bg/en/home/")], p=[
-    "Paleolítico, Neolítico e Calcolítico, artefatos trácios, esculturas antigas e exposição temporária, se ainda disponível na data."]),
-   dict(t="12h45–14h", n="Almoço e deslocamento a Boyana", m="restaurants Boyana Sofia", p=[]),
-   dict(t="14h–14h30", n="Igreja de Boyana", m="Boyana Church, Sofia", p=[
-    "Afrescos medievais de 1259; tempo de permanência interna reduzido por conservação."]),
-   dict(t="14h45–17h", n="Museu Nacional de História", m="National Historical Museum, Sofia", p=[
-    "Prioridade para os tesouros trácios, a Pré-História e as artes decorativas medievais."]),
+   dict(t="9h–9h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
+    l=[("Horário oficial", "https://historymuseum.org/boyana-church/")], p=[
+    "Patrimônio da UNESCO, com afrescos medievais de 1259. Abre às 9h (inverno: 9h–17h30), antes dos grupos. Entram até 9 pessoas por vez, por cerca de 10 minutos, por conservação."]),
+   dict(t="10h15–12h15", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
+    l=[("Horários e ingressos", "https://naim.bg/en/content/category/300/80/")], p=[
+    "Numa antiga mesquita do século XV. Paleolítico, Neolítico e Calcolítico, artefatos trácios, esculturas antigas e exposição temporária, se ainda disponível na data.",
+    "Inverno: 10h–17h, fecha às segundas; adulto 6 euros."]),
+   dict(t="12h30–13h30", n="Almoço no centro", m="restaurants Sofia center", p=[]),
+   dict(t="14h–15h30", n="Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia",
+    l=[("Página oficial", "https://nationalgallery.bg/visiting/museum-of-socialist-period/")], p=[
+    "Jardim com mais de 70 esculturas da era comunista (Lênin, Dimitrov e outros), a grande estrela vermelha que ficava no alto da antiga sede do Partido e uma sala com filmes de propaganda.",
+    "Terça a domingo, 10h–18h (bilheteria até 17h30); adulto 8 euros. Fica no bairro de Iztok, a cerca de 15 minutos de carro do centro."]),
+   dict(t="16h–18h", n="Fim de tarde — escolher um", p=[
+    "Opção 1: Museu Regional de História de Sofia, dentro do prédio dos Banhos Minerais, com a Serdica romana e a Sofia otomana.",
+    "Opção 2: Galeria Nacional Kvadrat 500, o grande museu de arte búlgara, atrás da Catedral Alexandre Nevsky.",
+    "Opção 3: mais lojas no Mercado Central (Tsentralni Hali) e nas ruas Graf Ignatiev e Tsar Shishman, com lojas pequenas e de design.",
+    "Horários a confirmar antes da viagem."]),
+   dict(t="20h", n="Jantar com show folclórico", m="Chevermeto restaurant Sofia", p=[
+    "Jantar com música e dança folclórica búlgara ao vivo. O Chevermeto é o mais conhecido; confirmar se há show na terça e reservar mesa."]),
   ]),
  dict(id="dia3", n=3, wd="Quarta", date="6/1", place="Rila → Plovdiv",
   title="Mosteiro de Rila e chegada a Plovdiv",
