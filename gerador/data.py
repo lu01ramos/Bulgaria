@@ -27,12 +27,11 @@ INTRO = [
 
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="4/1", place="Sofia",
-  title="Chegada, centro de Sofia e Museu Nacional de História",
+  title="Centro de Sofia, Boyana e Museu Nacional de História",
   route=route(["Alexander Nevsky Cathedral, Sofia", "Basilica of St. Sophia, Sofia",
                "Russian Church St. Nicholas, Sofia", "Rotunda of St. George, Sofia",
-               "Ancient Serdica Complex, Sofia", "Banya Bashi Mosque, Sofia",
-               "Central Mineral Baths, Sofia"], "walking"),
-  intro=["A manhã fica para descansar. A tarde aproveita que o Museu Nacional de História abre às segundas, e a noite fica para as lojas do Boulevard Vitosha."],
+               "Largo Serdica, Sofia", "Banya Bashi Mosque, Sofia"], "walking"),
+  intro=["Segunda-feira: ficam neste dia só os lugares que abrem às segundas. A cripta da Nevsky, a necrópole de Santa Sofia, a exposição de Sérdica, o Museu Arqueológico e o Museu de Arte Socialista fecham às segundas e foram para terça. Boyana e o Museu Nacional de História abrem todos os dias e ficam lado a lado, por isso vão juntos hoje."],
   walk="Jantar e pernoite em Sofia.",
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
@@ -42,62 +41,73 @@ DAYS = [
    dict(t="10h45–12h30", n="Descanso sem compromisso", p=[
     "Banho, descanso e tempo para se recuperar da viagem. Se o quarto ainda não estiver disponível, deixar as malas na recepção e adaptar a manhã com um café próximo ao hotel."]),
    dict(t="12h30–13h", n="Almoço rápido — banitsa", m="banitsa bakery Sofia center", p=[
-    "Lanche típico búlgaro: banitsa (massa folhada com queijo) com iogurte ou ayran, numa padaria do centro. Rápido, para aproveitar a tarde."]),
-   dict(t="13h15–13h35", n="Catedral de Alexandre Nevsky", m="Alexander Nevsky Cathedral, Sofia",
+    "Lanche típico búlgaro: banitsa (massa folhada com queijo) com iogurte ou ayran, numa padaria do centro."]),
+   dict(t="13h10–13h30", n="Catedral de Alexandre Nevsky", m="Alexander Nevsky Cathedral, Sofia",
     l=[("Horário oficial", "https://www.cathedral.bg/en/visit-us/")], p=[
-    "A grande catedral neobizantina, símbolo de Sofia. Observar as cúpulas, mármores, luminárias, iconóstase e pinturas murais.",
-    "Local: Alexander Nevsky Square, Sofia."]),
-   dict(t="13h35–13h55", n="Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
-    "A poucos minutos a pé da catedral. Construída no século VI, é uma das igrejas mais antigas da cidade e está ligada à história da Serdica cristã. A necrópole subterrânea fecha às segundas e fica para terça.",
-    "Local: 2 Paris Street, Sofia."]),
-   dict(t="14h–14h10", n="Igreja Russa de São Nicolau", m="Russian Church St. Nicholas, Sofia", p=[
+    "O grande cartão-postal de Sofia: cúpulas douradas, nave monumental, mármores, iconóstase e pinturas murais. Hoje só a igreja; a cripta (Museu de Arte Cristã) fecha às segundas e fica para terça."]),
+   dict(t="13h30–13h45", n="Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
+    "Igreja do século VI, ligada à Serdica cristã. Hoje só a igreja; a necrópole subterrânea fecha às segundas e fica para terça."]),
+   dict(t="13h50–14h", n="Igreja Russa de São Nicolau", m="Russian Church St. Nicholas, Sofia", p=[
     "Pequena igreja de 1914 com cúpulas douradas em estilo moscovita, no Boulevard Tsar Osvoboditel."]),
-   dict(t="14h15–14h35", n="Rotunda de São Jorge e Serdica", m="Rotunda of St. George, Sofia", p=[
-    "A Rotunda, do século IV, é o edifício mais antigo de Sofia, com afrescos medievais. Em volta e na estação de metrô Serdika ficam as ruínas romanas da antiga Serdica, ao ar livre e gratuitas."]),
-   dict(t="14h35–14h50", n="Mesquita Banya Bashi e Banhos Minerais", m="Banya Bashi Mosque, Sofia", p=[
-    "A mesquita otomana de 1576 e, ao lado, o belo prédio dos Banhos Minerais Centrais. Em frente há fontes públicas de água mineral quente."]),
-   dict(k="move", t="15h–15h30", n="Carro até o Museu Nacional de História", m="National Historical Museum, Sofia", p=[
-    "Cerca de 25 minutos até Boyana, no pé da montanha Vitosha."]),
-   dict(t="15h30–17h45", n="Museu Nacional de História", m="National Historical Museum, Sofia",
+   dict(t="14h05–14h25", n="Rotunda de São Jorge", m="Rotunda of St. George, Sofia", p=[
+    "No pátio da Presidência, a construção circular de tijolos do início do século IV, época de Constantino. Entrar e olhar a cúpula, com camadas de pinturas de vários séculos."]),
+   dict(t="14h25–14h40", n="Largo e ruínas de Sérdica ao ar livre", m="Largo Serdica, Sofia", p=[
+    "Caminhar entre os vestígios romanos no próprio centro, ao ar livre e grátis, inclusive na estação de metrô Serdika. A exposição coberta, com o mosaico de Félix, fecha às segundas e fica para terça."]),
+   dict(t="14h40–14h50", n="Mesquita Banya Bashi e Banhos Minerais", m="Banya Bashi Mosque, Sofia", p=[
+    "A mesquita otomana de 1576 e, ao lado, o prédio dos Banhos Minerais Centrais, com fontes públicas de água mineral quente em frente."]),
+   dict(k="move", t="14h55–15h20", n="Carro até Boyana", m="Boyana Church, Sofia", p=[
+    "Cerca de 25 minutos, no pé da montanha Vitosha."]),
+   dict(t="15h20–15h50", n="Igreja de Boyana", m="Boyana Church, Sofia",
+    l=[("Horário oficial", "https://historymuseum.org/boyana-church/")], p=[
+    "Patrimônio da UNESCO. Pequena por fora, guarda um dos interiores medievais mais importantes da Bulgária. Nos afrescos de 1259, reparar nos rostos, roupas e joias dos doadores, Kaloyan e Desislava.",
+    "Inverno: todos os dias, 9h–17h30. Entram até 9 pessoas por vez, por cerca de 10 minutos."]),
+   dict(t="15h55–17h45", n="Museu Nacional de História", m="National Historical Museum, Sofia",
     l=[("Horários e preços", "https://historymuseum.org/prices-and-working-time/")], p=[
-    "Abre todos os dias, inclusive segunda: no inverno, 9h30–18h, com bilheteria até 17h15. Prioridade para os tesouros trácios, a Pré-História e as artes decorativas medievais."]),
+    "A 5 minutos de Boyana, na antiga residência governamental. Prioridade para a ourivesaria trácia, antes de Kazanlak. Confirmar se o tesouro de Panagyurishte original estará exposto em janeiro, porque ele costuma viajar para exposições.",
+    "Abre todos os dias, inclusive segunda: no inverno, 9h30–18h, bilheteria até 17h15."]),
    dict(t="18h15–20h", n="Boulevard Vitosha — lojas e presentes", m="Vitosha Boulevard, Sofia",
     l=[("Top Gifts no mapa", maps("Top Gifts, Vitosha Blvd 28, Sofia")),
        ("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia")),
        ("Kiwi & Ceramics no mapa", maps("Kiwi & Ceramics, William Gladstone St 46, Sofia"))], p=[
-    "A principal rua de pedestres e compras do centro. Olhar lojas de roupas, acessórios, cosméticos e lembranças. Para presentes búlgaros, procurar cerâmicas tradicionais, pequenos objetos artesanais, livros e cartões ilustrados, cosméticos de rosas e doces de rosa.",
-    "Lojas para salvar no Maps: Top Gifts — Vitosha Blvd. 28 (lembranças tradicionais); Gifted — Ivan Denkoglu St. 24 (design, livros e souvenirs autorais); Kiwi & Ceramics — William Gladstone St. 46 (pequenos objetos e cerâmica artesanal)."]),
+    "A principal rua de pedestres e compras do centro. Para presentes búlgaros, procurar cerâmicas tradicionais, pequenos objetos artesanais, livros e cartões ilustrados, cosméticos de rosas e doces de rosa.",
+    "Lojas para salvar no Maps: Top Gifts — Vitosha Blvd. 28; Gifted — Ivan Denkoglu St. 24; Kiwi & Ceramics — William Gladstone St. 46."]),
    dict(t="20h15", n="Jantar — OPA Greek Restaurant", m="OPA Greek Restaurant, Vitosha Blvd 21, Sofia", p=[
-    "Restaurante grego com gyros, souvlaki, saladas e outros pratos mediterrâneos. Tem mesas internas e fica no próprio calçadão comercial, no Hotel Les Fleurs.",
+    "Restaurante grego no próprio calçadão, no Hotel Les Fleurs.",
     "Local: Vitosha Blvd 21, Sofia."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
-  title="Boyana, arqueologia e arte socialista",
-  route=route(["Boyana Church, Sofia", "Basilica of St. Sophia, Sofia", "National Archaeological Institute with Museum, Sofia",
-               "Museum of Socialist Art, Sofia"], "driving"),
-  intro=[],
+  title="Arqueologia, cristianismo primitivo e arte socialista",
+  route=route(["National Archaeological Institute with Museum, Sofia", "Largo Serdica, Sofia",
+               "Basilica of St. Sophia, Sofia", "Alexander Nevsky Cathedral, Sofia",
+               "Knyazheska Garden, Sofia", "Museum of Socialist Art, Sofia"], "walking"),
+  intro=["Dia dos lugares que fecham às segundas, quase todos a pé no centro. Só o Museu de Arte Socialista pede carro ou táxi."],
   walk="Pernoite em Sofia.",
   items=[
-   dict(t="9h–9h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
-    l=[("Horário oficial", "https://historymuseum.org/boyana-church/")], p=[
-    "Patrimônio da UNESCO, com afrescos medievais de 1259. Abre às 9h (inverno: 9h–17h30), antes dos grupos. Entram até 9 pessoas por vez, por cerca de 10 minutos, por conservação."]),
-   dict(t="10h–10h40", n="Necrópole da Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
-    "Museu subterrâneo sob a basílica: túmulos romanos e paleocristãos da antiga Serdica, com pinturas, e as fundações de igrejas anteriores. Entrada pelo lado da igreja, a 5 minutos a pé do Museu Arqueológico.",
-    "Fecha às segundas; abre de terça a domingo, por volta das 9h às 17h no inverno (confirmar)."]),
-   dict(t="10h50–12h45", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
+   dict(t="10h–12h", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
     l=[("Horários e ingressos", "https://naim.bg/en/content/category/300/80/")], p=[
-    "Numa antiga mesquita do século XV. Paleolítico, Neolítico e Calcolítico, artefatos trácios, esculturas antigas e exposição temporária, se ainda disponível na data.",
+    "O museu com mais tempo reservado. Começar pela Pré-História, com as figuras de argila do Calcolítico balcânico, e seguir pelas coleções trácias e romanas. Procurar o anúncio em pedra que convidava os habitantes de Sérdica para os jogos de gladiadores.",
     "Inverno: 10h–17h, fecha às segundas; adulto 6 euros."]),
-   dict(t="13h–14h", n="Almoço no centro", m="restaurants Sofia center", p=[]),
-   dict(t="14h20–15h50", n="Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia",
+   dict(t="12h05–12h35", n="Exposição de Sérdica", m="Ancient Serdica Complex, Sofia", p=[
+    "Na área do Largo, a poucos passos do museu. Casas romanas com banhos e aquecimento privativos e o mosaico de Félix.",
+    "Abre de terça a domingo (horário a confirmar)."]),
+   dict(t="12h45–13h45", n="Almoço no centro", m="restaurants Sofia center", p=[]),
+   dict(t="13h55–14h35", n="Necrópole da Basílica de Santa Sofia", m="Basilica of St. Sophia, 2 Paris Street, Sofia", p=[
+    "Para o interesse pelo cristianismo primitivo, talvez a visita mais especial do dia. Sob a basílica estão as fundações de três igrejas anteriores e uma necrópole com sepulturas dos séculos III a V. Procurar a inscrição no túmulo de Honório, identificado como servo de Deus.",
+    "Abre de terça a domingo, por volta das 9h às 17h no inverno (confirmar)."]),
+   dict(t="14h40–15h25", n="Cripta da Nevsky — Museu de Arte Cristã", m="Museum of Christian Art, Alexander Nevsky Crypt, Sofia",
+    l=[("Página oficial", "https://nationalgallery.bg/visiting/museum-of-christian-art/")], p=[
+    "Do outro lado da praça. Ícones búlgaros, fragmentos de afrescos, manuscritos e objetos litúrgicos, inclusive peças de mosteiros como Rila.",
+    "Terça a domingo, 10h–18h, fecha às segundas; adulto 10 euros."]),
+   dict(t="15h35–15h45", n="Jardim Knyazheska — local do Monumento ao Exército Soviético", m="Knyazheska Garden, Sofia", p=[
+    "Parada rápida a caminho do Museu de Arte Socialista. O monumento foi desmontado em dezembro de 2023 e as estátuas foram para um depósito, então hoje não se vê o conjunto. No jardim ficou o local do antigo monumento."]),
+   dict(k="move", t="15h45–16h", n="Carro ou táxi até o Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia", p=[
+    "Cerca de 15 minutos, no bairro de Iztok."]),
+   dict(t="16h–17h30", n="Museu de Arte Socialista", m="Museum of Socialist Art, Lachezar Stanchev 7, Sofia",
     l=[("Página oficial", "https://nationalgallery.bg/visiting/museum-of-socialist-period/")], p=[
-    "Jardim com mais de 70 esculturas da era comunista (Lênin, Dimitrov e outros), a grande estrela vermelha que ficava no alto da antiga sede do Partido e uma sala com filmes de propaganda.",
-    "Terça a domingo, 10h–18h (bilheteria até 17h30); adulto 8 euros. Fica no bairro de Iztok, a cerca de 15 minutos de carro do centro."]),
-   dict(t="16h15–18h", n="Fim de tarde — escolher um", p=[
-    "Opção 1: Museu Regional de História de Sofia, dentro do prédio dos Banhos Minerais, com a Serdica romana e a Sofia otomana.",
-    "Opção 2: Galeria Nacional Kvadrat 500, o grande museu de arte búlgara, atrás da Catedral Alexandre Nevsky.",
-    "Opção 3: mais lojas no Mercado Central (Tsentralni Hali) e nas ruas Graf Ignatiev e Tsar Shishman, com lojas pequenas e de design.",
-    "Horários a confirmar antes da viagem."]),
+    "Jardim com mais de 70 esculturas da era comunista (Lênin, Dimitrov e outros), a grande estrela vermelha da antiga sede do Partido e uma sala com filmes de propaganda.",
+    "Terça a domingo, 10h–18h, bilheteria até 17h30; adulto 8 euros."]),
+   dict(t="18h–19h30", n="Tempo livre ou mais lojas", m="Central Market Hall, Sofia", p=[
+    "Descanso no hotel ou lojas no Mercado Central (Tsentralni Hali) e nas ruas Graf Ignatiev e Tsar Shishman."]),
    dict(t="20h", n="Jantar com show folclórico", m="Chevermeto restaurant Sofia", p=[
     "Jantar com música e dança folclórica búlgara ao vivo. O Chevermeto é o mais conhecido; confirmar se há show na terça e reservar mesa."]),
   ]),
