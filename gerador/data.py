@@ -106,9 +106,13 @@ DAYS = [
     "Entrada pela lateral da catedral. Uma das maiores coleções de ícones do mundo, do século IV ao XIX, com fragmentos de afrescos, manuscritos e objetos litúrgicos.",
     "Terça a domingo, 10h–18h, bilheteria até 17h30. Adulto 10 euros."]),
    dict(k="move", t="17h10–17h25", n="A pé: Nevsky → Sofia Balkan Palace", p=["Cerca de 12–15 minutos pelo Boulevard Tsar Osvoboditel."]),
-   dict(t="17h25–19h45", n="Tempo livre", p=[
+   dict(t="17h25–19h30", n="Tempo livre", p=[
     "Descanso no hotel, compras no Vitosha, ao lado, ou algum programa extra. Aberto a essa hora: Red Flat, o apartamento comunista dos anos 1980 (até 18h, 9,20 euros)."]),
-   dict(t="20h", n="Jantar", p=[]),
+   dict(k="move", t="19h30–19h45", n="Táxi: Sofia Balkan Palace → Chevermeto (NDK)", m="Chevermeto, 1 Bulgaria Blvd, NDK, Sofia", p=["Cerca de 1,5 km: 5–10 minutos de táxi, ou 20 minutos a pé pelo Boulevard Vitosha."]),
+   dict(t="19h45", n="Jantar temático com show folclórico — Chevermeto", m="Chevermeto, 1 Bulgaria Blvd, NDK, Sofia",
+    l=[("Reservas (Rezzo)", "https://rezzo.bg/en/r/v/78/chevermeto")], p=[
+    "Restaurante de comida típica búlgara junto ao Palácio Nacional da Cultura (NDK), com música e danças folclóricas de todas as regiões do país; os dançarinos convidam o público a entrar na roda de horo. Programa a partir das 20h–20h30, com cantores, o conjunto de dança e músicos até cerca das 22h.",
+    "Aberto todos os dias, 12h–24h. Taxa do show cerca de 4,50 euros por pessoa, incluída na conta. Reservar mesa e confirmar que há programa na terça. Volta de táxi ao hotel."]),
   ]),
  dict(id="dia3", n=3, wd="Quarta", date="6/1", place="Rila → Plovdiv",
   title="Mosteiro de Rila e chegada a Plovdiv",
