@@ -165,17 +165,23 @@ DAYS = [
  dict(id="dia3", n=3, wd="Quarta", date="6/1", place="Rila → Plovdiv",
   title="Mosteiro de Rila e chegada a Plovdiv",
   route=route(["Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia", "Rila Monastery", "Dzhumaya Square, Plovdiv"], "driving"),
-  intro=[],
+  intro=["Dia 6 de janeiro é a Epifania ortodoxa, chamada na Bulgária de Yordanovden (Dia de São João Batista no rio Jordão). A tradição é o padre jogar uma cruz na água gelada de rios e lagos, e rapazes mergulharem para resgatá-la, o que traz saúde e sorte para o ano. Em algumas cidades, os homens dançam o horo dentro do rio. No mosteiro haverá liturgia festiva, e pode haver mais movimento."],
   walk="Observação: 6 de janeiro é a Epifania ortodoxa. Aguarda-se confirmação de abertura dos museus do mosteiro; horários de estrada são estimados. Pernoite em Plovdiv.",
   items=[
    dict(k="move", t="8h–10h", n="Carro: Sofia Balkan Palace → Mosteiro de Rila", m="Rila Monastery", p=[
     "Cerca de 120 km, 2 horas pela autoestrada Struma e depois pela estrada do vale de Rila. Prever margem adicional para clima e estrada."]),
    dict(t="10h–12h45", n="Mosteiro de Rila", m="Rila Monastery", l=[("Site oficial", "https://rilskimanastir.org/en/")], p=[
-    "Igreja, galerias pintadas, galeria de ícones e museus acessíveis. Ver a Cruz de Rafael, se a coleção estiver aberta."]),
+    "História: o mosteiro foi fundado no século X por São João de Rila (Ivan Rilski, c. 876–946), um eremita que viveu numa caverna destas montanhas e se tornou o santo padroeiro da Bulgária. Os monges ficaram aqui depois da morte dele, e no século XIV o senhor feudal Hrelyo reforçou o mosteiro; dessa época sobrevive a Torre de Hrelyo, de 1335, a construção mais antiga do conjunto.",
+    "Durante os quase cinco séculos de domínio otomano, Rila foi o grande guardião da língua, dos livros e da fé búlgaros, e chegou a ser saqueado várias vezes. Em 1833 um incêndio destruiu quase tudo. A reconstrução, entre 1834 e 1862, foi paga por doações de todo o país e virou um símbolo do Renascimento Nacional búlgaro. Patrimônio da UNESCO desde 1983.",
+    "O que ver: a Igreja da Natividade da Virgem (1834–1837), com cinco cúpulas e as galerias externas cobertas de afrescos coloridos, muitos de Zahari Zograf, o pintor mais famoso do Renascimento Nacional; repare nas cenas do Juízo Final, com demônios bem vivos. Dentro, a iconóstase de madeira dourada e o túmulo com relíquias de São João de Rila. A Torre de Hrelyo, com uma capela no último andar. A antiga cozinha, com uma chaminé que atravessa todos os andares e um caldeirão enorme. No museu, a Cruz de Rafael: uma cruz de madeira de cerca de 80 cm de altura em que o monge Rafael entalhou, com agulhas e lupa, 104 cenas bíblicas e mais de 600 figuras minúsculas; ele levou 12 anos e terminou o trabalho em 1802, quase cego.",
+    "Horário e valor: o pátio e a igreja abrem cedo, das 6h30 às 18h, com entrada gratuita; os museus abrem todos os dias, das 8h30 às 16h30, com bilhete combinado de cerca de 10 euros por adulto (a confirmar no dia da Epifania).",
+    "Dicas: ombros e joelhos cobertos; fotos não são permitidas dentro da igreja. O pátio fica a 1.150 m de altitude e costuma ter neve e gelo em janeiro: sapato com sola de borracha."]),
    dict(t="12h45–13h30", n="Almoço próximo ao mosteiro", m="bakery Rila Monastery", p=[
-    "Tem uma padaria atrás do mosteiro."]),
+    "A padaria que fica atrás do mosteiro, junto à porta dos fundos, é famosa pelos mekitsi, bolinhos de massa frita polvilhados com açúcar, que se comem quentes com iogurte. Há também restaurantes com truta da região, ao lado do mosteiro."]),
    dict(t="13h30–17h30/18h30", n="Deslocamento para Plovdiv e passeio leve", m="Kapana, Plovdiv", p=[
-    "Deslocamento para Plovdiv, check-in e passeio leve pela Praça Dzhumaya e pelo bairro Kapana."]),
+    "Deslocamento para Plovdiv (cerca de 190 km, 2h30–3h pela autoestrada Trakia), check-in e passeio leve pela Praça Dzhumaya e pelo bairro Kapana.",
+    "Plovdiv em resumo: é uma das cidades habitadas continuamente mais antigas da Europa, com pelo menos 6 mil anos. Foi a trácia Eumolpias; em 342 a.C. Filipe II da Macedônia, pai de Alexandre, o Grande, a conquistou e deu a ela o nome de Filipópolis. Com os romanos virou Trimontium, a cidade das três colinas, capital da província da Trácia, com teatro, estádio e fórum. Depois foi bizantina, búlgara e otomana (Filibe). No século XIX, os comerciantes ricos construíram as casas coloridas da Cidade Velha. Hoje é a segunda cidade do país e foi Capital Europeia da Cultura em 2019.",
+    "Kapana quer dizer 'a armadilha', por causa das ruelas em que era fácil se perder. Era o bairro dos artesãos e hoje é o bairro criativo, com cafés, bares e lojas de design."]),
   ]),
  dict(id="dia4", n=4, wd="Quinta", date="7/1", place="Plovdiv",
   title="Plovdiv com calma",
@@ -187,19 +193,31 @@ DAYS = [
   walk="Jantar e segunda noite em Plovdiv. Este dia foi propositalmente reservado à cidade, sem estrada para Stara Zagora.",
   items=[
    dict(t="9h–10h15", n="Basílica Episcopal de Filipópolis", m="Episcopal Basilica of Philippopolis, Plovdiv", p=[
-    "Mosaicos dos séculos IV–VI, em espaço protegido e coberto."]),
+    "História: a maior igreja paleocristã da Bulgária, do século IV, construída logo depois de o cristianismo virar religião oficial, quando Filipópolis era sede de um bispo. Foi destruída e coberta ao longo dos séculos, e os mosaicos ficaram escondidos sob a cidade. Depois de anos de escavação e restauração, foi aberta ao público em 2021, num prédio que protege o piso original.",
+    "O que ver: cerca de 2 mil m² de mosaicos em dois níveis, com mais de cem aves desenhadas, como pavões, faisões e patos, símbolos do paraíso e da vida eterna, e padrões geométricos. Há passarelas de vidro por cima dos mosaicos.",
+    "Dica: a visita inclui projeções que mostram como a basílica era; vale ver."]),
    dict(t="10h30–12h", n="Museu Arqueológico Regional", m="Regional Archaeological Museum, Plovdiv", p=[
-    "Coleções pré-históricas, trácias, gregas e romanas."]),
+    "História: fundado em 1882, é um dos museus mais antigos da Bulgária. Funciona num prédio do fim do século XIX na Praça Saedinenie (Praça da Unificação).",
+    "O que ver: peças da Pré-História da planície da Trácia, achados trácios de tumbas da região, cerâmica grega, esculturas e inscrições romanas de Filipópolis e moedas.",
+    "Contexto: a planície em volta de Plovdiv, uma das mais férteis dos Bálcãs, foi ocupada sem interrupção desde o Neolítico, e o museu mostra essa sequência de povos na mesma terra."]),
    dict(t="12h–13h", n="Almoço no centro", m="restaurants Plovdiv old town", p=[]),
    dict(t="13h–13h45", n="Teatro Romano e ruas históricas", m="Ancient Theatre of Philippopolis, Plovdiv",
     l=[("Ingressos dos monumentos", "https://oldplovdiv.bg/en/tickets")], p=[
-    "Teatro Romano e caminhada pelas ruas históricas."]),
+    "História: o teatro foi construído no fim do século I, provavelmente sob o imperador Domiciano, aproveitando a encosta entre duas colinas, e tinha lugar para cerca de 6 mil pessoas. Uma inscrição o liga ao concílio provincial da Trácia, que se reunia aqui. Ficou enterrado por séculos e só foi descoberto nos anos 1970, depois de um deslizamento de terra. É um dos teatros romanos mais bem conservados do mundo e ainda é usado para óperas e concertos no verão.",
+    "O que ver: a arquibancada em mármore, com as fileiras numeradas, e a cena, com colunas e nichos, e a vista para as montanhas Ródope ao fundo.",
+    "Dica: há um mirante gratuito na rua de cima, mas vale entrar para descer as arquibancadas. O bilhete combinado dos monumentos de Plovdiv sai mais em conta."]),
    dict(t="13h45–14h45", n="Casa Hindliyan", m="Hindliyan House, Plovdiv", p=[
-    "Interiores decorados e pintura mural do século XIX. Alternativa: Casa Klianti ou Museu Etnográfico."]),
+    "História: construída entre 1835 e 1840 para o comerciante armênio Stepan Hindliyan, que fazia negócios até a Índia. É um dos melhores exemplos das casas do Renascimento Nacional búlgaro: fachadas simétricas, andares de cima mais largos que os de baixo, apoiados em vigas curvas, e interiores pintados.",
+    "O que ver: as paredes pintadas com paisagens de cidades que o dono conheceu, como Veneza, Estocolmo e Istambul, os tetos de madeira entalhada e o banho turco particular, com água quente e fria, um luxo raro na época.",
+    "Contexto: no século XIX, a Cidade Velha de Plovdiv era o bairro dos comerciantes ricos, búlgaros, gregos e armênios, que competiam em casas cada vez mais decoradas. Alternativa: Casa Klianti ou Museu Etnográfico, na Casa Kuyumdzhioglu, a mais fotografada da cidade."]),
    dict(t="14h45–16h", n="São Constantino e Santa Helena, Porta Hisar e centro antigo", m="Church of St. Constantine and Helena, Plovdiv", p=[
-    "Igreja de São Constantino e Santa Helena, Porta Hisar e centro antigo; visita breve a Nebet Tepe apenas se o piso estiver seguro."]),
+    "História: a Igreja de São Constantino e Santa Helena fica no lugar onde, segundo a tradição, foram martirizados os santos Severiano e Mêmnon, em 304, e é considerada a mais antiga de Plovdiv. O prédio atual é de 1832, com iconóstase de madeira dourada em estilo barroco vienense e ícones de Zahari Zograf, o mesmo pintor de Rila.",
+    "A Porta Hisar (Hisar Kapia) era a porta leste da acrópole de Filipópolis. A base é romana, e ela foi refeita por bizantinos e otomanos; casas do século XIX foram construídas encostadas nas muralhas. Nebet Tepe é a colina onde ficava o povoado trácio original, a parte mais antiga de Plovdiv, com vista para a cidade toda.",
+    "Dica: as ruas da Cidade Velha são de pedras grandes e escorregadias no inverno; ir com calma, sapato de sola de borracha. Visita breve a Nebet Tepe apenas se o piso estiver seguro."]),
    dict(t="16h–17h15", n="Estádio Romano, Mesquita Dzhumaya e Kapana", m="Roman Stadium, Plovdiv", p=[
-    "Estádio Romano, Mesquita Dzhumaya (se aberta à visita), lojas, cafés e ruas de Kapana."]),
+    "História: o Estádio Romano foi construído no século II, provavelmente sob o imperador Adriano, para corridas e jogos atléticos, com cerca de 240 m de comprimento e lugar para até 30 mil pessoas. Quase todo ele está debaixo da rua principal de Plovdiv; só a curva norte, com as arquibancadas, ficou à vista, numa praça rebaixada.",
+    "A Mesquita Dzhumaya (mesquita de sexta-feira) foi construída no século XV, no reinado do sultão Murad II, sobre uma igreja mais antiga, e é uma das mesquitas otomanas mais antigas da Europa. Tem paredes de pedra e tijolo e um minarete com desenhos em zigue-zague.",
+    "Estádio Romano, Mesquita Dzhumaya (se aberta à visita), lojas, cafés e ruas de Kapana. Dica: na praça do estádio há cafés onde se prova lokum (bala turca) e café à turca."]),
   ]),
  dict(id="dia5", n=5, wd="Sexta", date="8/1", place="Stara Zagora → Kazanlak",
   title="Stara Zagora e Kazanlak",
@@ -208,20 +226,30 @@ DAYS = [
   intro=[],
   walk="Jantar e pernoite em Kazanlak, sem novo deslocamento longo. Essa mudança é a principal correção do roteiro. Observação: as visitas a céu aberto são curtas. Em caso de atraso, priorizar as Habitações Neolíticas e o Museu Iskra; as tumbas dependem do horário real e das condições de acesso.",
   items=[
-   dict(k="move", t="8h15–10h", n="Saída de Plovdiv para Stara Zagora", m="Stara Zagora", p=["Aproximadamente."]),
+   dict(k="move", t="8h15–10h", n="Saída de Plovdiv para Stara Zagora", m="Stara Zagora", p=["Cerca de 100 km, 1h15–1h45 pela autoestrada Trakia. Prever margem para o inverno.",
+    "Stara Zagora em resumo: foi a trácia Beroe, a romana Augusta Traiana, fundada pelo imperador Trajano no início do século II, e a otomana Eski Zagra. Na guerra de 1877, a cidade foi incendiada e quase totalmente destruída, e depois reconstruída com ruas retas, em quadrículas. No centro ainda se veem o fórum e partes do anfiteatro romanos."]),
    dict(t="10h–11h30", n="Museu das Habitações Neolíticas", m="Neolithic Dwellings Museum, Stara Zagora",
     l=[("Site oficial", "https://www.rimstz.eu/en/neolithic-dwellings-museum")], p=[
-    "Prioridade absoluta: casas do VI milênio a.C., fornos, cerâmica, instrumentos e contexto doméstico dos primeiros agricultores."]),
+    "Prioridade absoluta: casas do VI milênio a.C., fornos, cerâmica, instrumentos e contexto doméstico dos primeiros agricultores.",
+    "História: as duas casas foram descobertas em 1968, durante as obras de um hospital. Têm cerca de 8 mil anos e são das habitações neolíticas mais bem conservadas da Europa. Elas pegaram fogo na Antiguidade, e o incêndio acabou preservando o chão, os fornos, as vasilhas e até grãos no lugar onde estavam. O museu, construído por cima das casas, abriu em 1979.",
+    "Contexto: o Neolítico foi quando os humanos deixaram de ser caçadores e coletores e passaram a plantar, criar animais e morar em aldeias. A agricultura chegou à Europa justamente pelos Bálcãs, vinda da Anatólia, a atual Turquia, e Stara Zagora é um dos lugares onde se vê isso de mais perto."]),
    dict(t="11h30–12h30", n="Almoço e breve caminhada", m="restaurants Stara Zagora center", p=[
     "Sem compromisso com outro museu."]),
    dict(k="move", t="12h30–13h15", n="Viagem para Kazanlak", m="Kazanlak", p=[]),
    dict(t="13h15–14h30", n="Museu Histórico Iskra", m="Iskra Historical Museum, Kazanlak",
     l=[("Museu Iskra e tumbas", "https://kazanlakmuseum.com/en/?cid=24")], p=[
-    "Artefatos funerários trácios, bronze, ouro e contexto dos reis trácios."]),
+    "Artefatos funerários trácios, bronze, ouro e contexto dos reis trácios.",
+    "História: o Museu Iskra foi fundado em 1901 e é um dos mais antigos da Bulgária. Kazanlak fica no centro de dois vales famosos: o Vale das Rosas, que produz boa parte do óleo de rosa do mundo, usado em perfumes, e o Vale dos Reis Trácios, com mais de mil montes funerários.",
+    "Contexto: nos séculos V a III a.C., esta região era o coração do reino dos odrísios, o mais poderoso dos reinos trácios. O rei Seutes III fundou aqui perto a cidade de Seutópolis, sua capital, que hoje está debaixo das águas da represa de Koprinka. Os montes funerários eram túmulos de reis e nobres, com câmaras de pedra, pinturas e oferendas, e foram usados também como templos."]),
    dict(t="14h45–15h15", n="Réplica da Tumba Trácia de Kazanlak", m="Kazanlak Thracian Tomb replica", p=[
-    "Para observar as pinturas funerárias."]),
+    "Para observar as pinturas funerárias.",
+    "História: a tumba original foi descoberta por acaso em 1944, por soldados que cavavam um abrigo antiaéreo. É do fim do século IV a.C. e tem as pinturas murais mais bem conservadas da arte trácia; é Patrimônio da UNESCO desde 1979. Para protegê-la, a tumba original fica fechada, e a réplica fiel, ao lado, mostra tudo em tamanho real.",
+    "O que ver: na cúpula, o banquete funerário, com o casal sentado de mãos dadas, num gesto de despedida muito delicado, servos com presentes e cavalos; acima, uma corrida de carros. Repare nas cores, feitas de pigmentos naturais."]),
    dict(t="15h35–16h30", n="Tumba de Seutes III (Golyama Kosmatka)", m="Tomb of Seuthes III, Golyama Kosmatka, Shipka", p=[
-    "Se estiver aberta e o clima permitir. As demais tumbas ficam opcionais."]),
+    "Se estiver aberta e o clima permitir. As demais tumbas ficam opcionais.",
+    "História: o monte Golyama Kosmatka foi escavado em 2004 pelo arqueólogo Georgi Kitov, que concluiu ser o túmulo do rei Seutes III, que governou por volta de 330–300 a.C. O monte tem mais de 20 m de altura. Na frente da entrada foi achada, enterrada de propósito, uma cabeça de bronze do rei, em tamanho real, de uma estátua; dentro, uma coroa de folhas de ouro e outras oferendas.",
+    "O que ver: o corredor de entrada, uma câmara redonda com cúpula e a câmara funerária final, feita de um único bloco de granito com cerca de 60 toneladas, esculpido como um sarcófago-leito.",
+    "Dica: a tumba fica perto de Shipka, a uns 10 minutos de Kazanlak. No caminho se vê a Igreja Memorial de Shipka, com cúpulas douradas em estilo russo, construída em homenagem aos soldados mortos na guerra de 1877–1878."]),
   ]),
  dict(id="dia6", n=6, wd="Sábado", date="9/1", place="Kazanlak → Varna",
   title="Estrada até Varna e Museu Arqueológico",
@@ -230,12 +258,16 @@ DAYS = [
   walk="Jantar simples e pernoite em Varna. Observação: o Museu Arqueológico funciona, no horário de inverno publicado, de terça a sábado, das 10h às 17h, fechando domingo e segunda. O trajeto de Kazanlak deve começar cedo para preservar pelo menos três horas de museu.",
   items=[
    dict(k="move", t="7h15–11h30/12h", n="Viagem direta de Kazanlak a Varna", m="Varna", p=[
-    "Cerca de 284 km; referência de pouco mais de 4h sem atrasos de inverno."]),
+    "Cerca de 284 km; referência de pouco mais de 4h sem atrasos de inverno.",
+    "Varna em resumo: foi fundada no século VI a.C. por colonos gregos de Mileto com o nome de Odessos. Com os romanos virou Odessus, um porto rico, com as maiores termas romanas da Bulgária, cujas ruínas ainda se veem no centro. Em 1444 aconteceu aqui a Batalha de Varna, a última grande cruzada contra os otomanos, em que morreu o rei Vladislau III, da Polônia e da Hungria. Hoje é a terceira cidade do país e o principal porto no Mar Negro."]),
    dict(t="12h", n="Chegada ao hotel", p=[]),
    dict(t="13h–14h", n="Almoço", m="restaurants Varna center", p=[]),
    dict(t="14h30–17h30", n="Museu Arqueológico de Varna", m="Varna Archaeological Museum",
     l=[("Site oficial", "https://visit.varna.bg/en/arhaeological_museum.html")], p=[
-    "Ouro da necrópole calcolítica, sepultamentos do V milênio a.C., diferenciação social, metalurgia, Pré-História e coleções posteriores."]),
+    "Ouro da necrópole calcolítica, sepultamentos do V milênio a.C., diferenciação social, metalurgia, Pré-História e coleções posteriores.",
+    "História: em 1972, o operador de uma escavadeira, Raycho Marinov, encontrou objetos de ouro numa obra na periferia de Varna. Era a Necrópole de Varna, com cerca de 300 túmulos de 4600–4200 a.C. Ali está o ouro trabalhado mais antigo do mundo, mais velho que as pirâmides do Egito e que Troia.",
+    "O que ver: o túmulo 43, de um homem enterrado com mais de 1,5 kg de ouro: braceletes, colares, apliques de roupa e um cetro, sinal de um chefe ou sacerdote. Esse túmulo é a prova mais antiga conhecida de uma sociedade com ricos e pobres, com hierarquia. Há também cerâmica, ferramentas de cobre e túmulos simbólicos, sem corpo, com máscaras de argila.",
+    "Contexto: o museu funciona num grande prédio de 1898, construído como escola para moças. Além do ouro, mostra Odessos grega e romana, ícones e objetos medievais."]),
   ]),
  dict(id="dia7", n=7, wd="Domingo", date="10/1", place="Nessebar",
   title="Antiga Nessebar",
@@ -244,16 +276,25 @@ DAYS = [
   walk="Última noite em Varna. Observação: o último calendário oficial encontrado para o Museu Arqueológico e Santo Estêvão é de 2025, com abertura diária das 9h às 17h no inverno. Confirmar especificamente o domingo 10/01/2027 e eventuais outros interiores que necessitem agendamento.",
   items=[
    dict(k="move", t="9h–11h", n="Saída de Varna rumo à antiga Nessebar", m="Nessebar Old Town", p=[
-    "Em torno de 99 km por estrada. Reservar margem por eventuais atrasos."]),
+    "Em torno de 99 km por estrada. Reservar margem por eventuais atrasos.",
+    "Nessebar em resumo: a cidade velha fica numa pequena península ligada ao continente por um istmo estreito. Foi a trácia Menebria e, no fim do século VI a.C., virou a colônia grega Mesembria, fundada por dórios. Depois foi romana, bizantina e búlgara. Na Idade Média, chegou a ter cerca de 40 igrejas, e por isso é chamada de 'cidade das igrejas'. Patrimônio da UNESCO desde 1983. No inverno, sem os turistas do verão, fica bem tranquila."]),
    dict(t="11h–12h", n="Museu Arqueológico de Nessebar", m="Archaeological Museum Nessebar",
     l=[("Museu Antiga Nessebar", "https://www.ancient-nessebar.com/html/main_en.php?menu=working")], p=[
-    "Mesambria trácia, grega e romana e coleções medievais."]),
+    "Mesembria trácia, grega e romana e coleções medievais.",
+    "O que ver: cerâmica grega, joias de ouro, moedas cunhadas na própria Mesembria, lápides e uma boa coleção de ícones medievais e do Renascimento Nacional, que vieram das igrejas da cidade."]),
    dict(t="12h10–12h30", n="Igreja de Santo Estêvão", m="St. Stephen Church, Nessebar", p=[
-    "Com afrescos e iconóstase histórica."]),
+    "Com afrescos e iconóstase histórica.",
+    "História: também chamada de Nova Metrópole, foi construída nos séculos XI–XII e ampliada depois. O interior foi todo pintado em 1599, já no domínio otomano, com mais de mil figuras em 258 cenas, um dos conjuntos de afrescos mais completos da Bulgária.",
+    "O que ver: as paredes cobertas de cenas da vida de Cristo e dos milagres, a iconóstase de madeira entalhada do século XVIII e o púlpito."]),
    dict(t="12h30–13h30", n="Almoço simples na cidade antiga", m="restaurants Nessebar old town", p=[
     "Confirmar restaurantes abertos em janeiro."]),
    dict(t="13h30–16h", n="Muralhas, igrejas e casas históricas", m="Church of Christ Pantocrator, Nessebar", p=[
-    "Caminhada compacta pelas muralhas, Igreja de Cristo Pantocrator, ruínas da Basílica de Santa Sofia, Igreja de São João Aliturgetos e casas históricas. Adotar percurso mais curto se houver vento forte."]),
+    "Caminhada compacta pelas muralhas, Igreja de Cristo Pantocrator, ruínas da Basílica de Santa Sofia, Igreja de São João Aliturgetos e casas históricas. Adotar percurso mais curto se houver vento forte.",
+    "As muralhas: a entrada da cidade velha ainda tem restos da muralha e do portão, com partes trácias, gregas, romanas e bizantinas.",
+    "Igreja de Cristo Pantocrator (séculos XIII–XIV): famosa pela fachada decorada com faixas de tijolo vermelho e pedra branca, arcos, rosetas e peças de cerâmica verde, um estilo típico das igrejas medievais de Nessebar.",
+    "Basílica de Santa Sofia, a Velha Metrópole: ruínas de uma grande basílica dos séculos V–VI, que foi a sede do bispo de Mesembria. Ficaram as paredes e os arcos, sem teto, no meio da cidade.",
+    "Igreja de São João Aliturgetos (século XIV): fica na beira do mar e é considerada a mais bela da cidade. 'Aliturgetos' quer dizer 'sem liturgia': segundo a tradição, ela nunca chegou a ser consagrada. Foi danificada por um terremoto em 1913.",
+    "Casas históricas: casas do Renascimento Nacional, com térreo de pedra e andar de cima de madeira, projetado para a rua."]),
    dict(k="move", t="16h–18h", n="Retorno de carro a Varna", m="Varna", p=["Com margem para a estrada."]),
   ]),
  dict(id="dia8", n=8, wd="Segunda", date="11/1", place="Varna → Genebra",
@@ -264,7 +305,11 @@ DAYS = [
   walk="",
   items=[
    dict(t="9h–11h45", n="Caminhada pelo centro de Varna", m="Dormition of the Theotokos Cathedral, Varna", p=[
-    "Catedral da Dormição, Torre do Relógio, Praça da Independência e Teatro Stoyan Bachvarov, Boulevard Knyaz Boris I, Igreja de São Nicolau, Jardim do Mar e chegada à praia, conforme o clima."]),
+    "Catedral da Dormição, Torre do Relógio, Praça da Independência e Teatro Stoyan Bachvarov, Boulevard Knyaz Boris I, Igreja de São Nicolau, Jardim do Mar e chegada à praia, conforme o clima.",
+    "Catedral da Dormição da Mãe de Deus: construída entre 1880 e 1886, logo depois da libertação, em homenagem aos soldados russos, e inspirada nas igrejas de São Petersburgo. É a terceira maior catedral da Bulgária. Dentro, os vitrais, a iconóstase de madeira e o trono do bispo entalhados.",
+    "Torre do Relógio (1880) e Teatro Stoyan Bachvarov (1932): a torre foi um presente da comunidade de comerciantes à cidade; o teatro, em estilo neobarroco, fica na Praça da Independência, o coração de Varna.",
+    "Boulevard Knyaz Boris I: a rua principal de pedestres, com lojas e cafés; leva o nome do príncipe que cristianizou a Bulgária em 864.",
+    "Jardim do Mar (Morska Gradina): parque de mais de um século ao longo da praia, com alamedas, monumentos e mirantes sobre o Mar Negro. No inverno o mar costuma estar cinza e agitado, mas a caminhada vale a pena."]),
    dict(t="11h45–12h30", n="Almoço leve ou café", p=[
     "Almoço leve ou café e retorno ao hotel para recolher as malas."]),
    dict(k="move", t="13h", n="Saída para o aeroporto", m="Varna Airport", p=[
@@ -275,7 +320,8 @@ DAYS = [
 ]
 
 RESERVAR = [
- ("4/1", "Mesa no interior do The Little Things para o almoço de 4/1.", "dia1"),
+ ("4/1", "Reserva da visita à Igreja de Boyana por volta das 13h (reservation@boyanachurch.info).", "dia1"),
+ ("5/1", "Mesa no Chevermeto para o jantar com show folclórico, às 19h45.", "dia2"),
  ("4/1", "Pedir ao Sofia Balkan Palace check-in às 10h30 e confirmar o estacionamento.", "dia1"),
  ("4–11/1", "Transporte adequado ao inverno para a estrada.", "dia3"),
 ]
@@ -283,7 +329,7 @@ CONFIRMAR = [
  ("6/1", "Horário especial do Mosteiro de Rila na Epifania e abertura dos museus do mosteiro.", "dia3"),
  ("8/1", "Acesso à Tumba de Seutes III (Golyama Kosmatka).", "dia5"),
  ("10/1", "Interiores de Nessebar no domingo (Museu Arqueológico e Santo Estêvão) e restaurantes abertos em janeiro.", "dia7"),
- ("5/1", "Exposição temporária do Museu Arqueológico Nacional ainda em cartaz.", "dia2"),
+ ("5/1", "Programa folclórico do Chevermeto na terça e preço da necrópole de Santa Sofia.", "dia2"),
  ("11/1", "Horário do voo de saída de Varna.", "dia8"),
 ]
 LEMBRETES = "Janeiro é pleno inverno: em Sofia e no interior as temperaturas costumam ficar perto ou abaixo de zero, com possibilidade de neve na estrada para Rila; no litoral, em Varna e Nessebar, faz um pouco menos frio, mas venta. Levem calçado impermeável com sola de borracha, casaco quente e roupas em camadas. Nas tumbas e ruínas a céu aberto, as visitas são curtas."
