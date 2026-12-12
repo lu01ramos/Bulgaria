@@ -35,9 +35,13 @@ DAYS = [
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
     "Desembarque, controle de passaportes, retirada das malas e do carro alugado."]),
-   dict(k="move", t="9h45–10h30", n="Carro: aeroporto → hotel", p=["Cerca de 25–45 minutos até o centro, conforme o trânsito. Check-in antecipado pedido para as 10h30; confirmar o estacionamento do hotel."]),
-   dict(t="10h30–11h30", n="Check-in e descanso rápido", p=[
-    "Se o quarto ainda não estiver disponível, deixar as malas na recepção."]),
+   dict(k="move", t="9h45–10h30", n="Carro: aeroporto → Sofia Balkan Palace", p=["Cerca de 25–45 minutos até o centro, conforme o trânsito. Check-in antecipado pedido para as 10h30; confirmar o estacionamento do hotel."]),
+   dict(t="10h30–11h30", n="Check-in no Sofia Balkan Palace e descanso rápido", m="Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia",
+    l=[("História do hotel", "https://famoushotels.org/hotels/grand-hotel-balkan"), ("O Largo (Wikipédia)", "https://en.wikipedia.org/wiki/The_Largo")], p=[
+    "Praça Sveta Nedelya, 5, no Largo. Se o quarto ainda não estiver disponível, deixar as malas na recepção.",
+    "História: o prédio parece antigo, mas é dos anos 1950. Faz parte do Largo, o conjunto de prédios de poder que o regime comunista ergueu no centro de Sofia, em estilo classicismo socialista. O terreno foi atingido pelos bombardeios da Segunda Guerra e limpo em 1952.",
+    "O Grand Hotel Balkan foi construído entre 1954 e 1956, na mesma ala da antiga sede do Conselho de Estado, hoje a Presidência, pelos arquitetos Petso Zlatev e Petar Zagorski. Em 1986, depois de uma reforma completa, reabriu como Sheraton Sofia Hotel Balkan: foi o primeiro contrato de gestão de uma rede hoteleira ocidental no Leste Europeu, ainda em pleno comunismo. Hoje se chama Sofia Balkan Palace.",
+    "No pátio interno entre o hotel e a Presidência fica a Rotunda de São Jorge, do século IV, e debaixo da praça em frente estão as ruínas romanas de Sérdica: o hotel fica literalmente em cima de 1.700 anos de história."]),
    dict(t="11h30–12h15", n="Lanche rápido na padaria — banitsa", m="banitsa bakery Sofia center", p=[
     "Banitsa (massa folhada com queijo) com ayran, numa padaria perto do hotel. Cerca de 3–5 euros."]),
    dict(k="move", t="12h30–13h", n="Carro: centro → Igreja de Boyana", m="Boyana Church, Sofia", p=["Cerca de 25–30 minutos até o pé da montanha Vitosha. Estacionamento pequeno junto à igreja."]),
