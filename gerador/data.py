@@ -233,7 +233,7 @@ DAYS = [
     "O que ver: peças da Pré-História da planície da Trácia, achados trácios de tumbas da região, cerâmica grega, esculturas e inscrições romanas de Filipópolis e moedas. A planície em volta de Plovdiv, uma das mais férteis dos Bálcãs, foi ocupada sem interrupção desde o Neolítico, e o museu mostra essa sequência de povos na mesma terra.",
     "Horário e valor: inverno, 9h–17h (fonte não oficial; confirmar). Preço a confirmar."]),
    dict(t="Após 17h", n="Cafés, lojas e passeio pelo centro", m="Knyaz Alexander I Street, Plovdiv", p=[
-    "A Rua Knyaz Alexander I é a rua de pedestres principal, uma das mais longas da Europa, cheia de lojas e cafés, e passa por cima do Estádio Romano. Voltar a Kapana para um café ou drinque, ou descer até o Jardim do Czar Simeão, com a fonte iluminada."]),
+    "A Rua Knyaz Alexander I é a rua de pedestres principal, uma das mais longas da Europa, cheia de lojas e cafés, e passa por cima do Estádio Romano. Voltar a Kapana para um café ou drinque, ou descer até o Jardim do Czar Simeão, o parque central."]),
   ]),
  dict(id="dia5", n=5, wd="Sexta", date="8/1", place="Stara Zagora → Kazanlak",
   title="Stara Zagora e Kazanlak",
