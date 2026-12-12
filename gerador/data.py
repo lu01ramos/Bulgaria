@@ -28,8 +28,8 @@ INTRO = [
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="4/1", place="Sofia",
   title="Chegada, Boyana, Museu Nacional de História e compras",
-  route=route(["Boyana Church, Sofia", "National Historical Museum, Sofia",
-               "Vitosha Boulevard, Sofia"], "driving"),
+  route=route(["Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia", "Boyana Church, Sofia", "National Historical Museum, Sofia",
+               "Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia"], "driving"),
   intro=["Segunda-feira: os museus do centro fecham. O dia fica com a Igreja de Boyana e o Museu Nacional de História, de carro, com bastante tempo para o museu, e as lojas na volta. Pôr do sol por volta das 17h."],
   walk="Jantar no Vitosha e pernoite em Sofia.",
   items=[
@@ -43,8 +43,8 @@ DAYS = [
     "O Grand Hotel Balkan foi construído entre 1954 e 1956, na mesma ala da antiga sede do Conselho de Estado, hoje a Presidência, pelos arquitetos Petso Zlatev e Petar Zagorski. Em 1986, depois de uma reforma completa, reabriu como Sheraton Sofia Hotel Balkan: foi o primeiro contrato de gestão de uma rede hoteleira ocidental no Leste Europeu, ainda em pleno comunismo. Hoje se chama Sofia Balkan Palace.",
     "No pátio interno entre o hotel e a Presidência fica a Rotunda de São Jorge, do século IV, e debaixo da praça em frente estão as ruínas romanas de Sérdica: o hotel fica literalmente em cima de 1.700 anos de história."]),
    dict(t="11h30–12h15", n="Lanche rápido na padaria — banitsa", m="banitsa bakery Sofia center", p=[
-    "Banitsa (massa folhada com queijo) com ayran, numa padaria perto do hotel. Cerca de 3–5 euros."]),
-   dict(k="move", t="12h30–13h", n="Carro: centro → Igreja de Boyana", m="Boyana Church, Sofia", p=["Cerca de 25–30 minutos até o pé da montanha Vitosha. Estacionamento pequeno junto à igreja."]),
+    "Banitsa (massa folhada com queijo) com ayran, numa padaria perto do hotel, no Largo ou no começo do Vitosha, a 2–5 minutos a pé. Cerca de 3–5 euros."]),
+   dict(k="move", t="12h30–13h", n="Carro: Sofia Balkan Palace → Igreja de Boyana", m="Boyana Church, Sofia", p=["Cerca de 10 km, 25–30 minutos pelo Bulevard Bulgaria até o pé da montanha Vitosha. Estacionamento pequeno junto à igreja."]),
    dict(t="13h–13h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
     l=[("Informações oficiais", "https://boyanachurch.info/en/visitors-information-en/")], p=[
     "Patrimônio da UNESCO. Nos afrescos de 1259, reparar nos rostos, roupas e joias dos doadores, Kaloyan e Desislava.",
@@ -54,27 +54,27 @@ DAYS = [
     l=[("Horários e preços", "https://en.historymuseum.org/prices-and-working-time/")], p=[
     "O maior acervo do país, com mais de 3 horas de visita. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
     "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão."]),
-   dict(k="move", t="16h45–17h20", n="Carro: Museu Nacional → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
-   dict(k="move", t="17h20–17h30", n="A pé: hotel → Boulevard Vitosha", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
+   dict(k="move", t="16h45–17h20", n="Carro: Museu Nacional → Sofia Balkan Palace", p=["Cerca de 9 km, 30–35 minutos com o trânsito do fim de tarde. Deixar o carro no hotel."]),
+   dict(k="move", t="17h20–17h30", n="A pé: Sofia Balkan Palace → Boulevard Vitosha", p=["2 minutos: o calçadão começa na Praça Sveta Nedelya, ao lado do hotel."]),
    dict(t="A partir de 17h30", n="Boulevard Vitosha — compras e jantar, sem hora para voltar", m="Vitosha Boulevard, Sofia",
     l=[("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia"))], p=[
     "As lojas abrem normalmente às segundas. Lojas pequenas costumam fechar entre 19h e 20h; as do Vitosha e os shoppings ficam abertos até mais tarde (os shoppings, até 22h). Começar pelo calçadão do Vitosha; se sobrar tempo, as lojinhas das ruas Graf Ignatiev e Tsar Shishman ficam ao lado."]),
    dict(t="Jantar", n="Social Café Bar & Kitchen", m="Social Cafe Bar & Kitchen, Vitosha Blvd 16, Sofia", p=[
-    "No próprio Boulevard Vitosha, 16. Ambiente moderno e animado, com salão interno amplo: pizzas, massas frescas, risotos, hambúrgueres, carnes grelhadas e coquetéis. Aberto das 10h à 1h. Depois, a pé para o hotel."]),
+    "No próprio Boulevard Vitosha, 16. Ambiente moderno e animado, com salão interno amplo: pizzas, massas frescas, risotos, hambúrgueres, carnes grelhadas e coquetéis. Aberto das 10h à 1h. Depois, 5 minutos a pé de volta ao hotel."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
   title="Sérdica romana, arqueologia e cristianismo primitivo, a pé",
-  route=route(["Largo Serdica, Sofia", "Rotunda of St. George, Sofia",
+  route=route(["Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia", "Largo Serdica, Sofia", "Rotunda of St. George, Sofia",
                "National Archaeological Institute with Museum, Sofia", "Ancient Serdica Complex, Sofia",
                "Sofia History Museum, Sofia", "Basilica of St. Sophia, Sofia",
                "Alexander Nevsky Cathedral, Sofia"], "walking"),
-  intro=["Dia todo a pé, num raio de 15 minutos; o carro fica no hotel. Aqui estão os museus que fecham às segundas. Visitas rápidas nas igrejas e mais tempo nos museus de arqueologia."],
+  intro=["Dia todo a pé, num raio de 15 minutos do Sofia Balkan Palace; o carro fica no hotel. Aqui estão os museus que fecham às segundas. Visitas rápidas nas igrejas e mais tempo nos museus de arqueologia."],
   walk="Pernoite em Sofia.",
   items=[
-   dict(k="move", t="9h10–9h20", n="A pé: hotel → Largo", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
+   dict(k="move", t="9h15–9h20", n="A pé: Sofia Balkan Palace → Largo", p=["1–2 minutos: o hotel fica no próprio Largo, e as ruínas estão na praça em frente."]),
    dict(t="9h20–9h35", n="Largo e ruínas de Sérdica ao ar livre", m="Largo Serdica, Sofia", p=[
     "A rua principal romana, casas e lapidário, vistos do nível da rua e da passagem do metrô Serdika. Grátis, aberto das 7h às 22h."]),
-   dict(k="move", t="9h35–9h40", n="A pé: Largo → Rotunda", p=["Cerca de 5 minutos, até o pátio da Presidência."]),
+   dict(k="move", t="9h35–9h40", n="A pé: Largo → Rotunda", p=["Cerca de 5 minutos, até o pátio interno atrás do hotel e da Presidência."]),
    dict(t="9h40–10h", n="Rotunda de São Jorge", m="Rotunda of St. George, Sofia", p=[
     "A construção mais antiga de Sofia, do século IV, com camadas de afrescos dos séculos X a XIV e ruínas romanas em volta. Grátis.",
     "Não há horário oficial publicado; é igreja ativa, com missa diária. Se estiver fechada, voltar no fim do dia."]),
@@ -114,12 +114,12 @@ DAYS = [
   ]),
  dict(id="dia3", n=3, wd="Quarta", date="6/1", place="Rila → Plovdiv",
   title="Mosteiro de Rila e chegada a Plovdiv",
-  route=route(["Sofia", "Rila Monastery", "Dzhumaya Square, Plovdiv"], "driving"),
+  route=route(["Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia", "Rila Monastery", "Dzhumaya Square, Plovdiv"], "driving"),
   intro=[],
   walk="Observação: 6 de janeiro é a Epifania ortodoxa. Aguarda-se confirmação de abertura dos museus do mosteiro; horários de estrada são estimados. Pernoite em Plovdiv.",
   items=[
-   dict(k="move", t="8h–10h", n="Viagem de Sofia ao Mosteiro de Rila", m="Rila Monastery", p=[
-    "Aproximadamente. Prever margem adicional para clima e estrada."]),
+   dict(k="move", t="8h–10h", n="Carro: Sofia Balkan Palace → Mosteiro de Rila", m="Rila Monastery", p=[
+    "Cerca de 120 km, 2 horas pela autoestrada Struma e depois pela estrada do vale de Rila. Prever margem adicional para clima e estrada."]),
    dict(t="10h–12h45", n="Mosteiro de Rila", m="Rila Monastery", l=[("Site oficial", "https://rilskimanastir.org/en/")], p=[
     "Igreja, galerias pintadas, galeria de ícones e museus acessíveis. Ver a Cruz de Rafael, se a coleção estiver aberta."]),
    dict(t="12h45–13h30", n="Almoço próximo ao mosteiro", m="bakery Rila Monastery", p=[
@@ -226,7 +226,7 @@ DAYS = [
 
 RESERVAR = [
  ("4/1", "Mesa no interior do The Little Things para o almoço de 4/1.", "dia1"),
- ("4/1", "Pedir ao hotel de Sofia check-in antes do horário habitual.", "dia1"),
+ ("4/1", "Pedir ao Sofia Balkan Palace check-in às 10h30 e confirmar o estacionamento.", "dia1"),
  ("4–11/1", "Transporte adequado ao inverno para a estrada.", "dia3"),
 ]
 CONFIRMAR = [
