@@ -27,37 +27,38 @@ INTRO = [
 
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="4/1", place="Sofia",
-  title="Chegada, Museu Nacional de História, Boyana e a Nevsky",
-  route=route(["National Historical Museum, Sofia", "Boyana Church, Sofia",
+  title="Chegada, Boyana, Museu Nacional de História e a Nevsky",
+  route=route(["Boyana Church, Sofia", "National Historical Museum, Sofia",
                "Alexander Nevsky Cathedral, Sofia", "Vitosha Boulevard, Sofia"], "driving"),
-  intro=["Segunda-feira: os museus do centro fecham. O dia fica com os dois locais que abrem às segundas, o Museu Nacional de História e a Igreja de Boyana, de carro, e a igreja da Nevsky na volta. Pôr do sol por volta das 17h."],
+  intro=["Segunda-feira: os museus do centro fecham. O dia fica com a Igreja de Boyana e o Museu Nacional de História, de carro, com bastante tempo para o museu, e a igreja da Nevsky e as lojas na volta. Pôr do sol por volta das 17h."],
   walk="Jantar e pernoite em Sofia.",
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
     "Desembarque, controle de passaportes, retirada das malas e do carro alugado."]),
-   dict(k="move", t="9h45–10h45", n="Carro: aeroporto → hotel", p=["Cerca de 25–45 minutos até o centro, conforme o trânsito. Pedir check-in antecipado e confirmar o estacionamento do hotel."]),
-   dict(t="10h45–12h30", n="Descanso sem compromisso", p=[
-    "Banho, descanso e tempo para se recuperar da viagem. Se o quarto ainda não estiver disponível, deixar as malas na recepção e tomar um café perto do hotel."]),
-   dict(t="12h30–13h10", n="Almoço rápido — banitsa", m="banitsa bakery Sofia center", p=[
-    "Lanche típico búlgaro: banitsa (massa folhada com queijo) com ayran, numa padaria perto do hotel. Cerca de 3–5 euros."]),
-   dict(k="move", t="13h10–13h40", n="Carro: hotel → Museu Nacional de História", m="National Historical Museum, Sofia", p=["Cerca de 25–30 minutos até o bairro de Boyana. Estacionamento no museu."]),
-   dict(t="13h40–15h40", n="Museu Nacional de História", m="National Historical Museum, Sofia",
-    l=[("Horários e preços", "https://en.historymuseum.org/prices-and-working-time/")], p=[
-    "O maior acervo do país. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
-    "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão. Não há mais bilhete combinado com Boyana."]),
-   dict(k="move", t="15h40–15h45", n="Carro: Museu Nacional → Igreja de Boyana", p=["Cerca de 5 minutos."]),
-   dict(t="15h45–16h10", n="Igreja de Boyana", m="Boyana Church, Sofia",
+   dict(k="move", t="9h45–10h30", n="Carro: aeroporto → hotel", p=["Cerca de 25–45 minutos até o centro, conforme o trânsito. Check-in antecipado pedido para as 10h30; confirmar o estacionamento do hotel."]),
+   dict(t="10h30–11h30", n="Check-in e descanso rápido", p=[
+    "Se o quarto ainda não estiver disponível, deixar as malas na recepção."]),
+   dict(t="11h30–12h15", n="Lanche rápido na padaria — banitsa", m="banitsa bakery Sofia center", p=[
+    "Banitsa (massa folhada com queijo) com ayran, numa padaria perto do hotel. Cerca de 3–5 euros."]),
+   dict(k="move", t="12h30–13h", n="Carro: centro → Igreja de Boyana", m="Boyana Church, Sofia", p=["Cerca de 25–30 minutos até o pé da montanha Vitosha. Estacionamento pequeno junto à igreja."]),
+   dict(t="13h–13h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
     l=[("Informações oficiais", "https://boyanachurch.info/en/visitors-information-en/")], p=[
     "Patrimônio da UNESCO. Nos afrescos de 1259, reparar nos rostos, roupas e joias dos doadores, Kaloyan e Desislava.",
-    "Inverno: 9h–17h30. Entram até 9 pessoas por vez, por 10 minutos, sem fotos. Reserva pedida por e-mail para cerca de 15h45 (reservation@boyanachurch.info). Bilhete 10 euros, comprado na própria igreja."]),
-   dict(k="move", t="16h10–16h45", n="Carro: Boyana → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
-   dict(k="move", t="16h45–16h55", n="A pé: hotel → Catedral Nevsky", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
-   dict(t="16h55–17h25", n="Catedral de Alexandre Nevsky (só a igreja)", m="Alexander Nevsky Cathedral, Sofia",
+    "Inverno: 9h–17h30. Entram até 9 pessoas por vez, por 10 minutos, sem fotos; 30 minutos já contando a fila. Bilhete 10 euros, comprado na igreja. Reserva por e-mail (reservation@boyanachurch.info)."]),
+   dict(k="move", t="13h30–13h35", n="Carro: Boyana → Museu Nacional de História", p=["Cerca de 5 minutos. Estacionamento no museu."]),
+   dict(t="13h35–16h35", n="Museu Nacional de História", m="National Historical Museum, Sofia",
+    l=[("Horários e preços", "https://en.historymuseum.org/prices-and-working-time/")], p=[
+    "O maior acervo do país, com cerca de 3 horas de visita. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
+    "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão. Se quiserem ficar mais, dá para ir até as 18h e trocar a Nevsky por terça."]),
+   dict(k="move", t="16h35–17h10", n="Carro: Museu Nacional → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
+   dict(k="move", t="17h10–17h20", n="A pé: hotel → Catedral Nevsky", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
+   dict(t="17h20–17h45", n="Catedral de Alexandre Nevsky (só a igreja)", m="Alexander Nevsky Cathedral, Sofia",
     l=[("Horário oficial", "https://www.cathedral.bg/en/visit-us/")], p=[
-    "O grande cartão-postal de Sofia: cúpulas douradas, nave monumental, mármores e iconóstase. Grátis; ombros e joelhos cobertos. A cripta fecha às segundas e fica para terça."]),
-   dict(t="17h30–19h45", n="Tempo livre — compras no Boulevard Vitosha", m="Vitosha Boulevard, Sofia",
+    "O grande cartão-postal de Sofia: cúpulas douradas, nave monumental, mármores e iconóstase. Aberta todos os dias, 7h–19h; às 17h há o serviço da tarde, então entrar em silêncio. Grátis; ombros e joelhos cobertos. A cripta fecha às segundas e fica para terça."]),
+   dict(k="move", t="17h45–18h", n="A pé: Nevsky → Boulevard Vitosha", p=["Cerca de 15 minutos."]),
+   dict(t="18h–19h45", n="Compras no Boulevard Vitosha", m="Vitosha Boulevard, Sofia",
     l=[("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia"))], p=[
-    "Sugestão: a principal rua de pedestres e compras, e as ruas Graf Ignatiev e Tsar Shishman, com lojas pequenas e de design, a 10 minutos a pé da Nevsky."]),
+    "As lojas abrem normalmente às segundas. Lojas pequenas costumam fechar entre 19h e 20h; as do Vitosha e os shoppings ficam abertos até mais tarde (os shoppings, até 22h). Começar pelas lojinhas das ruas Graf Ignatiev e Tsar Shishman e deixar o calçadão para o fim."]),
    dict(t="20h", n="Jantar", p=[]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
