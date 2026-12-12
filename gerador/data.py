@@ -43,13 +43,13 @@ DAYS = [
    dict(k="move", t="13h10–13h40", n="Carro: hotel → Museu Nacional de História", m="National Historical Museum, Sofia", p=["Cerca de 25–30 minutos até o bairro de Boyana. Estacionamento no museu."]),
    dict(t="13h40–15h40", n="Museu Nacional de História", m="National Historical Museum, Sofia",
     l=[("Horários e preços", "https://en.historymuseum.org/prices-and-working-time/")], p=[
-    "O maior acervo do país. Prioridade para o ouro trácio (tesouros de Panagyurishte, Rogozen e Lukovit), depois arte romana e medieval. Os tesouros às vezes viajam para exposições; a confirmação foi pedida ao museu por e-mail.",
-    "Inverno: todos os dias, 9h30–18h, saída até 17h15. Comprar o bilhete combinado com Boyana: 15 leva, cerca de 7,70 euros."]),
+    "O maior acervo do país. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
+    "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão. Não há mais bilhete combinado com Boyana."]),
    dict(k="move", t="15h40–15h45", n="Carro: Museu Nacional → Igreja de Boyana", p=["Cerca de 5 minutos."]),
    dict(t="15h45–16h10", n="Igreja de Boyana", m="Boyana Church, Sofia",
     l=[("Informações oficiais", "https://boyanachurch.info/en/visitors-information-en/")], p=[
     "Patrimônio da UNESCO. Nos afrescos de 1259, reparar nos rostos, roupas e joias dos doadores, Kaloyan e Desislava.",
-    "Inverno: 9h–17h30. Entram até 9 pessoas por vez, por 10 minutos, sem fotos. Reserva pedida por e-mail para cerca de 15h45. Bilhete avulso 10 euros, se não comprar o combinado."]),
+    "Inverno: 9h–17h30. Entram até 9 pessoas por vez, por 10 minutos, sem fotos. Reserva pedida por e-mail para cerca de 15h45 (reservation@boyanachurch.info). Bilhete 10 euros, comprado na própria igreja."]),
    dict(k="move", t="16h10–16h45", n="Carro: Boyana → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
    dict(k="move", t="16h45–16h55", n="A pé: hotel → Catedral Nevsky", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
    dict(t="16h55–17h25", n="Catedral de Alexandre Nevsky (só a igreja)", m="Alexander Nevsky Cathedral, Sofia",
@@ -79,7 +79,7 @@ DAYS = [
    dict(k="move", t="10h", n="A pé: Rotunda → Museu Arqueológico", p=["2 minutos, do outro lado da Presidência."]),
    dict(t="10h–11h45", n="Museu Arqueológico Nacional", m="National Archaeological Institute with Museum, Sofia",
     l=[("Horários e ingressos", "https://naim.bg/en/content/category/300/80/")], p=[
-    "Numa mesquita otomana do século XV. Ouro trácio do Tesouro de Valchitran, achados de tumbas reais trácias, esculturas e inscrições romanas; procurar o anúncio dos jogos de gladiadores de Sérdica.",
+    "Numa mesquita otomana do século XV. Ouro trácio do Tesouro de Valchitran e algumas peças do Tesouro de Lukovit, achados de tumbas reais trácias, esculturas e inscrições romanas; procurar o anúncio dos jogos de gladiadores de Sérdica.",
     "Inverno: terça a domingo, 10h–17h, última entrada 16h30. Adulto 6 euros; audioguia no celular 3 euros."]),
    dict(k="move", t="11h45–11h55", n="A pé: Museu Arqueológico → exposição de Sérdica", p=["5 a 10 minutos, até a entrada no Boulevard Maria Luiza."]),
    dict(t="11h55–12h40", n="Exposição Antiga Sérdica", m="Ancient Serdica Complex, Sofia",
