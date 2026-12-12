@@ -47,7 +47,7 @@ DAYS = [
    dict(k="move", t="11h30", n="A pé: hotel → padaria", p=["2–5 minutos, no Largo ou no começo do Boulevard Vitosha."]),
    dict(t="11h30–12h15", n="Lanche rápido na padaria — banitsa", m="banitsa bakery Sofia center", p=[
     "Banitsa é a torta salgada mais típica da Bulgária: massa filo em camadas com ovos e queijo branco (sirene), comida no café da manhã ou como lanche. Acompanha ayran (iogurte salgado para beber) ou boza (bebida fermentada de cereais, adocicada).",
-    "Valor: cerca de 3–5 euros por pessoa.",
+    "Valor: cerca de 3–5 euros por pessoa (estimativa).",
     "Dica: as padarias de rua vendem banitsa por peso ou por pedaço, ainda quente; peça 'banitsa sas sirene' (com queijo)."]),
    dict(k="move", t="12h30–13h", n="Carro: Sofia Balkan Palace → Igreja de Boyana", m="Boyana Church, Sofia", p=["Cerca de 10 km, 25–30 minutos pelo Boulevard Bulgaria, no sentido da montanha Vitosha. Estacionamento pequeno junto à igreja (Rua Boyansko Ezero, 3)."]),
    dict(t="13h–13h30", n="Igreja de Boyana", m="Boyana Church, Sofia",
@@ -112,7 +112,7 @@ DAYS = [
    dict(k="move", t="13h50", n="A pé: Banhos Minerais → almoço", p=["1–2 minutos: o Mercado Central fica do outro lado da rua."]),
    dict(t="13h50–15h", n="Almoço", m="restaurants near Banya Bashi Mosque, Sofia", p=[
     "Perto da Mesquita Banya Bashi ou no Mercado Central (Tsentralni Hali), um mercado coberto de 1911 com lanchonetes, doces e produtos de rosa.",
-    "Valor: cerca de 10–20 euros por pessoa.",
+    "Valor: cerca de 10–20 euros por pessoa (estimativa).",
     "Dica: provar a salada shopska (tomate, pepino, pimentão e queijo sirene ralado) e a sopa tarator, de iogurte e pepino."]),
    dict(k="move", t="15h–15h20", n="Caminhada em direção à Basílica de Santa Sofia", p=["Cerca de 1,5 km, 15–20 minutos para o leste, pela Rua Knyaz Aleksandar Dondukov ou pelo Boulevard Tsar Osvoboditel, passando pela Igreja Russa de São Nicolau."]),
    dict(t="15h20–16h20", n="Basílica de Santa Sofia e necrópole subterrânea", m="Basilica of St. Sophia, 2 Paris Street, Sofia",
@@ -134,7 +134,7 @@ DAYS = [
     "Dicas: às 17h começa o serviço da tarde, então visitar em silêncio, com chance de ouvir os cantos ortodoxos. Ombros e joelhos cobertos."]),
    dict(t="17h45", n="Retorno ao hotel ou parada para um café", m="Sofia Balkan Palace, 5 Sveta Nedelya Square, Sofia", p=[
     "Da Nevsky ao hotel são cerca de 1 km, 12–15 minutos a pé pelo Boulevard Tsar Osvoboditel, passando pelo Parlamento, pela Igreja Russa e pelo Palácio Real. Descanso até o jantar."]),
-   dict(k="move", t="19h30–19h45", n="Táxi: Sofia Balkan Palace → Chevermeto (NDK)", m="Chevermeto, 1 Bulgaria Blvd, NDK, Sofia", p=["Cerca de 1,5 km: 5–10 minutos de táxi (uns 3–5 euros), ou 20 minutos a pé pelo Boulevard Vitosha."]),
+   dict(k="move", t="19h30–19h45", n="Táxi: Sofia Balkan Palace → Chevermeto (NDK)", m="Chevermeto, 1 Bulgaria Blvd, NDK, Sofia", p=["Cerca de 1,5 km: 5–10 minutos de táxi (uns 3–5 euros, estimativa), ou 20 minutos a pé pelo Boulevard Vitosha."]),
    dict(t="19h45", n="Jantar temático com show folclórico — Chevermeto", m="Chevermeto, 1 Bulgaria Blvd, NDK, Sofia",
     l=[("Reservas (Rezzo)", "https://rezzo.bg/en/r/v/78/chevermeto")], p=[
     "História: o nome vem do chevermé, cordeiro inteiro assado no espeto, prato de festa das montanhas Ródope. O restaurante fica junto ao Palácio Nacional da Cultura (NDK), grande centro de congressos dos anos 1980.",
