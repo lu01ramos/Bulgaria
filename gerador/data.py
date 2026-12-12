@@ -27,10 +27,10 @@ INTRO = [
 
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="4/1", place="Sofia",
-  title="Chegada, Boyana, Museu Nacional de História e a Nevsky",
+  title="Chegada, Boyana, Museu Nacional de História e compras",
   route=route(["Boyana Church, Sofia", "National Historical Museum, Sofia",
-               "Alexander Nevsky Cathedral, Sofia", "Vitosha Boulevard, Sofia"], "driving"),
-  intro=["Segunda-feira: os museus do centro fecham. O dia fica com a Igreja de Boyana e o Museu Nacional de História, de carro, com bastante tempo para o museu, e a igreja da Nevsky e as lojas na volta. Pôr do sol por volta das 17h."],
+               "Vitosha Boulevard, Sofia"], "driving"),
+  intro=["Segunda-feira: os museus do centro fecham. O dia fica com a Igreja de Boyana e o Museu Nacional de História, de carro, com bastante tempo para o museu, e as lojas na volta. Pôr do sol por volta das 17h."],
   walk="Jantar e pernoite em Sofia.",
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
@@ -46,17 +46,13 @@ DAYS = [
     "Patrimônio da UNESCO. Nos afrescos de 1259, reparar nos rostos, roupas e joias dos doadores, Kaloyan e Desislava.",
     "Inverno: 9h–17h30. Entram até 9 pessoas por vez, por 10 minutos, sem fotos; 30 minutos já contando a fila. Bilhete 10 euros, comprado na igreja. Reserva por e-mail (reservation@boyanachurch.info)."]),
    dict(k="move", t="13h30–13h35", n="Carro: Boyana → Museu Nacional de História", p=["Cerca de 5 minutos. Estacionamento no museu."]),
-   dict(t="13h35–16h35", n="Museu Nacional de História", m="National Historical Museum, Sofia",
+   dict(t="13h35–17h", n="Museu Nacional de História", m="National Historical Museum, Sofia",
     l=[("Horários e preços", "https://en.historymuseum.org/prices-and-working-time/")], p=[
-    "O maior acervo do país, com cerca de 3 horas de visita. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
-    "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão. Se quiserem ficar mais, dá para ir até as 18h e trocar a Nevsky por terça."]),
-   dict(k="move", t="16h35–17h10", n="Carro: Museu Nacional → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
-   dict(k="move", t="17h10–17h20", n="A pé: hotel → Catedral Nevsky", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
-   dict(t="17h20–17h45", n="Catedral de Alexandre Nevsky (só a igreja)", m="Alexander Nevsky Cathedral, Sofia",
-    l=[("Horário oficial", "https://www.cathedral.bg/en/visit-us/")], p=[
-    "O grande cartão-postal de Sofia: cúpulas douradas, nave monumental, mármores e iconóstase. Aberta todos os dias, 7h–19h; às 17h há o serviço da tarde, então entrar em silêncio. Grátis; ombros e joelhos cobertos. A cripta fecha às segundas e fica para terça."]),
-   dict(k="move", t="17h45–18h", n="A pé: Nevsky → Boulevard Vitosha", p=["Cerca de 15 minutos."]),
-   dict(t="18h–19h45", n="Compras no Boulevard Vitosha", m="Vitosha Boulevard, Sofia",
+    "O maior acervo do país, com cerca de 3h30 de visita. Prioridade para o ouro trácio: o Tesouro de Panagyurishte e parte do Tesouro de Rogozen estão expostos (confirmado pelo museu por e-mail em dezembro de 2026). Depois, arte romana e medieval.",
+    "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão. Se quiserem, dá para ficar até as 18h e encurtar as compras."]),
+   dict(k="move", t="17h–17h35", n="Carro: Museu Nacional → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
+   dict(k="move", t="17h35–17h50", n="A pé: hotel → lojas do centro", p=["Cerca de 10–15 minutos, conforme a localização do hotel."]),
+   dict(t="17h50–19h45", n="Compras no Boulevard Vitosha", m="Vitosha Boulevard, Sofia",
     l=[("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia"))], p=[
     "As lojas abrem normalmente às segundas. Lojas pequenas costumam fechar entre 19h e 20h; as do Vitosha e os shoppings ficam abertos até mais tarde (os shoppings, até 22h). Começar pelas lojinhas das ruas Graf Ignatiev e Tsar Shishman e deixar o calçadão para o fim."]),
    dict(t="20h", n="Jantar", p=[]),
@@ -99,13 +95,16 @@ DAYS = [
     l=[("Página oficial da necrópole", "https://sofiahistorymuseum.bg/en/chain-offices/%E2%80%9Cst-sofia%E2%80%9D-basilica-archeological-level")], p=[
     "A igreja do século VI e, embaixo dela, cerca de 50 túmulos dos séculos III a V, as fundações de três igrejas anteriores e o túmulo de Honório, com a inscrição em vermelho \"Honório, servo de Deus\".",
     "Igreja grátis, todos os dias. Necrópole: terça a domingo, 10h–17h30 no inverno; cerca de 3 euros (preço a confirmar)."]),
-   dict(k="move", t="15h55–16h", n="A pé: Santa Sofia → cripta da Nevsky", p=["Do outro lado da praça."]),
-   dict(t="16h–16h40", n="Cripta da Nevsky — Museu de Arte Cristã", m="Museum of Christian Art, Alexander Nevsky Crypt, Sofia",
+   dict(k="move", t="15h55–16h", n="A pé: Santa Sofia → Catedral Nevsky", p=["Do outro lado da praça."]),
+   dict(t="16h–16h25", n="Catedral de Alexandre Nevsky (a igreja)", m="Alexander Nevsky Cathedral, Sofia",
+    l=[("Horário oficial", "https://www.cathedral.bg/en/visit-us/")], p=[
+    "O grande cartão-postal de Sofia: cúpulas douradas, nave monumental, mármores e iconóstase. Aberta todos os dias, 7h–19h; às 17h há o serviço da tarde. Grátis; ombros e joelhos cobertos."]),
+   dict(t="16h25–17h05", n="Cripta da Nevsky — Museu de Arte Cristã", m="Museum of Christian Art, Alexander Nevsky Crypt, Sofia",
     l=[("Página oficial", "https://nationalgallery.bg/visiting/museum-of-christian-art/")], p=[
-    "Uma das maiores coleções de ícones do mundo, do século IV ao XIX, com fragmentos de afrescos, manuscritos e objetos litúrgicos.",
+    "Entrada pela lateral da catedral. Uma das maiores coleções de ícones do mundo, do século IV ao XIX, com fragmentos de afrescos, manuscritos e objetos litúrgicos.",
     "Terça a domingo, 10h–18h, bilheteria até 17h30. Adulto 10 euros."]),
-   dict(t="16h40–19h45", n="Tempo livre", p=[
-    "Compras, ou algum programa extra. Abertos a essa hora: Red Flat, o apartamento comunista dos anos 1980 (até 18h, 9,20 euros), e o Museu de Arte Socialista (táxi de 15 minutos, bilheteria até 17h30, já escurecendo)."]),
+   dict(t="17h05–19h45", n="Tempo livre", p=[
+    "Compras, ou algum programa extra. Aberto a essa hora: Red Flat, o apartamento comunista dos anos 1980 (até 18h, 9,20 euros)."]),
    dict(t="20h", n="Jantar", p=[]),
   ]),
  dict(id="dia3", n=3, wd="Quarta", date="6/1", place="Rila → Plovdiv",
