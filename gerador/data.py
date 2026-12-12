@@ -31,7 +31,7 @@ DAYS = [
   route=route(["Boyana Church, Sofia", "National Historical Museum, Sofia",
                "Vitosha Boulevard, Sofia"], "driving"),
   intro=["Segunda-feira: os museus do centro fecham. O dia fica com a Igreja de Boyana e o Museu Nacional de História, de carro, com bastante tempo para o museu, e as lojas na volta. Pôr do sol por volta das 17h."],
-  walk="Jantar e pernoite em Sofia.",
+  walk="Jantar no Vitosha e pernoite em Sofia.",
   items=[
    dict(t="8h30", n="Chegada ao Aeroporto de Sofia", m="Sofia Airport", p=[
     "Desembarque, controle de passaportes, retirada das malas e do carro alugado."]),
@@ -52,10 +52,11 @@ DAYS = [
     "Aberto na segunda, 4/01, das 9h30 às 18h; bilheteria até 17h15 (confirmado pelo museu). Adulto 9 euros; aceita cartão."]),
    dict(k="move", t="16h45–17h20", n="Carro: Museu Nacional → hotel", p=["Cerca de 30–35 minutos, com o trânsito do fim de tarde. Deixar o carro no hotel."]),
    dict(k="move", t="17h20–17h30", n="A pé: hotel → Boulevard Vitosha", p=["Cerca de 10 minutos, conforme a localização do hotel."]),
-   dict(t="17h30–19h45", n="Compras no Boulevard Vitosha", m="Vitosha Boulevard, Sofia",
+   dict(t="A partir de 17h30", n="Boulevard Vitosha — compras e jantar, sem hora para voltar", m="Vitosha Boulevard, Sofia",
     l=[("Gifted no mapa", maps("Gifted, Ivan Denkoglu St 24, Sofia"))], p=[
     "As lojas abrem normalmente às segundas. Lojas pequenas costumam fechar entre 19h e 20h; as do Vitosha e os shoppings ficam abertos até mais tarde (os shoppings, até 22h). Começar pelo calçadão do Vitosha; se sobrar tempo, as lojinhas das ruas Graf Ignatiev e Tsar Shishman ficam ao lado."]),
-   dict(t="20h", n="Jantar", p=[]),
+   dict(t="Jantar", n="Social Café Bar & Kitchen", m="Social Cafe Bar & Kitchen, Vitosha Blvd 16, Sofia", p=[
+    "No próprio Boulevard Vitosha, 16. Ambiente moderno e animado, com salão interno amplo: pizzas, massas frescas, risotos, hambúrgueres, carnes grelhadas e coquetéis. Aberto das 10h à 1h. Depois, a pé para o hotel."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="5/1", place="Sofia",
   title="Sérdica romana, arqueologia e cristianismo primitivo, a pé",
